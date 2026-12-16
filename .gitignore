@@ -1,0 +1,22 @@
+# Secrets / Environment
+.env
+.env.*
+!.env.example
+
+# ESP-IDF build artifacts & generated files
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# IDE / OS
+.vscode/
+.DS_Store
+Thumbs.db
